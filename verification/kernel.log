@@ -1,0 +1,51 @@
+leanchecker --verbose Core94
+replaying Core94
+KERNEL PASS Core94
+leanchecker --verbose Foundation94
+replaying Foundation94
+KERNEL PASS Foundation94
+leanchecker --verbose Arithmetic94
+replaying Arithmetic94
+KERNEL PASS Arithmetic94
+leanchecker --verbose Construction94
+replaying Construction94
+KERNEL PASS Construction94
+leanchecker --verbose Disjoint94
+replaying Disjoint94
+KERNEL PASS Disjoint94
+leanchecker --verbose Tau94
+replaying Tau94
+KERNEL PASS Tau94
+leanchecker --verbose Projection94
+replaying Projection94
+KERNEL PASS Projection94
+leanchecker --verbose Reduction94
+replaying Reduction94
+KERNEL PASS Reduction94
+leanchecker --verbose Extension94
+replaying Extension94
+KERNEL PASS Extension94
+leanchecker --verbose Buckets94
+replaying Buckets94
+KERNEL PASS Buckets94
+leanchecker --verbose Common94
+replaying Common94
+KERNEL PASS Common94
+leanchecker --verbose Mixed94
+replaying Mixed94
+KERNEL PASS Mixed94
+leanchecker --verbose Classes94
+replaying Classes94
+KERNEL PASS Classes94
+leanchecker --verbose Main94
+replaying Main94
+KERNEL PASS Main94
+leanchecker --verbose Labels94
+replaying Labels94
+KERNEL PASS Labels94
+leanchecker --verbose Contract94
+replaying Contract94
+KERNEL PASS Contract94
+leanchecker --verbose Audit94
+replaying Audit94
+KERNEL PASS Audit94

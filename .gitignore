@@ -4,3 +4,6 @@
 *.aux
 *.log
 *.out
+
+!verification/build.log
+!verification/kernel.log

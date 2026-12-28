@@ -1,0 +1,84 @@
+{
+  "schema": "spark-local-lean-v1",
+  "source_commit": "4c0cd9772cabc5f42d651c7ce7f75b5d1df2a14d",
+  "source_repo": "AlexZander-666/cubic-gap-double-covers",
+  "host": "spark-8f40",
+  "arch": "aarch64",
+  "clean_build": true,
+  "exit_code": 0,
+  "build_log_sha256": "0e5b429770e933e10ae0b49eb1de733d8965b4c8a9f0fdb73ebaab54a7b4d911",
+  "kernel_log": "verification/kernel.log",
+  "kernel_log_sha256": "fe0c86015f0a77633c39c72c0c8b3db96af742b7becc733e4196f0986b4cf38d",
+  "local_replay_modules": [
+    "Core94",
+    "Foundation94",
+    "Arithmetic94",
+    "Construction94",
+    "Disjoint94",
+    "Tau94",
+    "Projection94",
+    "Reduction94",
+    "Extension94",
+    "Buckets94",
+    "Common94",
+    "Mixed94",
+    "Classes94",
+    "Main94",
+    "Labels94",
+    "Contract94",
+    "Audit94"
+  ],
+  "project_module_count": 17,
+  "project_source_sha256": {
+    "Lean/Arithmetic94.lean": "df8e9ed582a8d606631ec73e025aed58bd31439deb1848c16b667a4716f5a9ed",
+    "Lean/Audit94.lean": "f7b311c078120133e3b7038f547bfc451e9ce3b310b3be8b2ae931ed9d65ba76",
+    "Lean/Buckets94.lean": "fb15438fda7cb9e508c41f5f78fdb28d27ac2d395d40c8f8c7a034273abde946",
+    "Lean/Classes94.lean": "f4e9e8e53219dc2a76e9556cb77db5e189e747f9e96814556c53d5b1f19fa436",
+    "Lean/Common94.lean": "4f25837477ad4d7cace25f0a42c7c149a050cfb7c9a40e84bb1fadd63b22a39c",
+    "Lean/Construction94.lean": "1f2309ee59d3848c3307ae9d20c876bc00e6e7d72c24d7c2dbb1dc0fb2887a55",
+    "Lean/Contract94.lean": "51d24b8d7ec92fa92173f2a8ba1f17ce1bf1fa3b87bbe63814ee56dbb1f634c3",
+    "Lean/Core94.lean": "2b594df5fb51a14e35bc6eef4562fb4167ac3f15ba8f9dc23558db28bde502a8",
+    "Lean/Disjoint94.lean": "19e6bb1ecffb8f1d9d772b9e073246215d13ec8424cfaed8636b6129fdff31be",
+    "Lean/Extension94.lean": "03e9284cc75b56144fb0f0530d5909c35a0b756ad7b87fa3e5972c6b28f7f732",
+    "Lean/Foundation94.lean": "e1586a2de219f38ba4e2337760e3255428dff15c40b155b22c226946197bb644",
+    "Lean/Labels94.lean": "fe34bc50ab8b4c619bc7f0d08fd6e9d2410c29b264b22fdba2488dda66364392",
+    "Lean/Main94.lean": "d96a7607cff59e4d59cd8c07ec57f4fc38e1fc5414c7288dd46c76d8eb3aed33",
+    "Lean/Mixed94.lean": "2eba7328758777d5d4940e1f0f64e3bfb621bd533a6f37a038a57b0bde80532d",
+    "Lean/Projection94.lean": "243e75bb45d246b16f5985a69326a3625c4710dba71801747c6c5b07175a58bc",
+    "Lean/Reduction94.lean": "1a2179f58daffc7fca7175f2ff3bbbd53452fbbe58ab8a42c992506d92b18dd0",
+    "Lean/Tau94.lean": "23ce59fdb9917aeaeee0b88780835f1614d15695b280d1a4cfce54f9f2e8ff03",
+    "Lean/lake-manifest.json": "49b4e336e74290afd7a2522ee5e325e510a072e7091924b3e321a421b3c1e82e",
+    "Lean/lakefile.toml": "38bdb7560e0a05eede156030e61fe3d6fdf6d12ebb405492c5af8da96385fb0f",
+    "Lean/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "dependency_commits": {
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "claims": [
+    {
+      "claim_id": "cubic-gap-double-covers-v1",
+      "natural_statement": "For every integer k >= 3, over all nonempty finite families of distinct k-sets except precisely a family of two disjoint edges, the maximum M of the number of inclusion-minimal four-element double covers is attained and satisfies choose(k,3) <= choose(k,2)^2 - M <= (k-1)^3, hence k^3/27 <= choose(k,2)^2 - M <= k^3.",
+      "statement_hash": "1464330aaf3490d11b5607c494046aa878a01954c84ad18f95e0c18278683d50",
+      "proof_declaration": "P94.cubicGap",
+      "canonical_declaration": "P94.Claim",
+      "lean_file": "Lean/Contract94.lean",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "external_computational_certificate": {
+    "status": "PASS",
+    "depends_on_external_certificate": false
+  }
+}

@@ -1,0 +1,232 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.02in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A cubic gap for minimal four-point double covers},pdfauthor={Bowen Zuo and Xiaojuan Luo}}
+\newcommand{\F}{\mathcal F}
+\newcommand{\G}{\mathcal G}
+\newcommand{\set}[1]{\{#1\}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\title{A cubic gap for minimal four-point double covers}
+\author{Bowen Zuo\thanks{\texttt{blackwhitez246@gmail.com}} \quad
+Xiaojuan Luo\thanks{Corresponding author. \texttt{luoxj@ecust.edu.cn}}\\[4pt]
+\small East China University of Science and Technology}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Two disjoint $k$-sets have $\binom{k}{2}^2$ minimal four-point double
+covers. We exclude precisely this family and show that the resulting
+maximum falls short by at least $\binom{k}{3}$ and at most $(k-1)^3$
+for every $k\ge3$. The key step is to retain a loss of
+$\binom{k-1}{2}$ in a reduction along a small transversal. We count
+repeated representations in the common-point case and choose the
+transversal before counting the four classes in the two-point case.
+\end{abstract}
+
+\section{The restricted maximum}
+Let $\F$ be a finite nonempty family of distinct $k$-sets on
+$V=\bigcup\F$. A double cover is a subset meeting each edge in at least
+two points. Let $N(\F)$ count four-element double covers $C\subseteq V$
+for which every proper subset fails to be a double cover. Each set is
+counted once. It suffices to check single deletions, since every proper
+subset is contained in a single deletion. Write
+\[
+ q(k)=\binom{k}{2},\qquad B(k)=q(k)^2,\qquad L(k)=\binom{k}{3},
+\]
+with a binomial coefficient equal to zero if the nonnegative upper
+index is too small. In the notation of Bai et al.~\cite{bai},
+$N(\F)=\phi(\F,2,2)$. Their Theorem~1.5 gives the unrestricted maximum
+$B(k)$. We ask how much the maximum changes upon deleting the example
+of two disjoint edges. A family with a disjoint pair and at least one
+further edge remains admissible.
+
+\begin{theorem}\label{main}
+For $k\ge3$, let $M(k)$ be the maximum over admissible families, with no
+bound on the size of the ground set. Then
+\[
+ L(k)\le B(k)-M(k)\le(k-1)^3 .
+\]
+In particular $k^3/27\le B(k)-M(k)\le k^3$ for all $k\ge3$.
+\end{theorem}
+
+We follow the transversal decomposition of \cite[Section~4]{bai}.
+The ordered choices used below come from the argument of
+\cite[Proposition~1.1]{bai}. In the unrestricted induction the classes
+meeting a chosen transversal may use the whole increase in $B$.
+We show how to save the increase in $L$, including when the projected
+family itself is excluded. We make no claim about the exact restricted maximum.
+
+\section{Induction and two direct bounds}
+We prove $N(\F)+L(k)\le B(k)$ by induction from $k=2$.
+For $k=2$ a double cover contains the entire union, so at most one
+minimal cover can be counted. For $k\ge3$ put $m=k-1$ and $R=q(m)$.
+We use
+\begin{equation}\label{step}
+ B(k)=B(m)+m^3,\qquad L(k)=L(m)+R .
+\end{equation}
+Thus for an admissible $m$-uniform family $\G$ it suffices to prove
+$N(\F)\le N(\G)+m^3-R$.
+
+\paragraph{A disjoint pair.}
+Let $A,B$ be disjoint edges and $H$ a third edge. Put
+$u=|A\setminus H|$, $v=|B\setminus H|$, swapping $A,B$ to have
+$1\le u\le v$. We have $u+v\ge k$ even if $H$ has outside points.
+Every double cover of size four consists of exactly two points in $A$ and two in $B$.
+If the first pair meets $A\setminus H$ and the second lies in
+$B\setminus H$, it misses the required intersection with $H$.
+These choices are distinct, so
+\[
+ B(k)-N(\F)\ge [q(k)-q(k-u)]q(v).
+\]
+For $u=1$ this is at least $(k-1)q(k-1)\ge L(k)$.
+For $u\ge2$ the factors are at least $2k-3$ and $k(k-2)/8$,
+respectively, and $3(2k-3)\ge4(k-1)$ gives the result.
+Henceforth the edges intersect pairwise.
+
+\paragraph{No transversal of size at most two.}
+An ordinary transversal meets every edge. Fix an edge $A$.
+Choose $x\in A$, then $y$ in a fixed edge avoiding $x$, and a pair
+in a fixed edge avoiding both $x,y$. The edge at each step depends
+only on the preceding choices. Each four-point double cover has at
+least two choices at each of the first two steps, and the last edge
+contains its two remaining points. Each choice recovers only one set.
+Consequently $4N(\F)\le k^2q(k)$, leaving a deficit of at least
+$k^2(k-1)(k-2)/8\ge L(k)$. If no three-point transversal exists,
+there are no such covers, since any three of their points would suffice.
+
+\section{A common point}
+Suppose $a$ belongs to all edges and delete it to form $\G$. The count
+avoiding $a$ equals $N(\G)$, since intersections of all subsets are
+unchanged. Removing $a$ from a counted cover containing it leaves a
+minimal ordinary three-point transversal of $\G$. Indeed, a further
+deletion preserving the transversal would contradict minimality upstairs.
+Denote the number of these minimal transversals of $\G$ by $T$.
+
+Suppose $\G$ has distinct intersecting edges $X,Y$, with
+$r=|X\cap Y|\in[1,m-1]$. Consider $m^3$ positions for ordered choices.
+Take the first point $x$ in $X$, then a point in a fixed edge avoiding
+$x$, then a point in a fixed edge avoiding both earlier points.
+Use $Y$ at the second step whenever $x\in X\setminus Y$. If an avoiding
+edge does not exist, leave all positions below that prefix unused.
+Every minimal three-point transversal $S$ has a representation starting
+at each point in $S\cap X$. Each proper prefix fails to be a transversal,
+and the chosen avoiding edge supplies a new point of $S$.
+
+Give each representation of $S$ reciprocal weight according to its
+number of representations. Other positions have weight zero. The sum
+is $T$. The $m(m-r)r$ positions with $x\in X\setminus Y$ and second
+point in $X\cap Y$ have weight at most $1/2$, since a represented set
+then has two possible first points. Thus
+\[
+ m^3-T\ge m(m-r)r/2\ge R ,
+\]
+where $(r-1)(m-1-r)\ge0$. The projected family is admissible, so
+\eqref{step} applies.
+
+If the edges of $\G$ are pairwise disjoint, a minimal ordinary
+transversal takes exactly one point per edge. For three edges,
+$T=m^3$ and $N(\G)=0$, so the deficit is at least $R^2\ge L(m+1)$
+by $3m(m-1)\ge2(m+1)$. Otherwise $T=0$ and $N(\G)\le B(m)$:
+a minimal double cover takes two per edge, so only two edges can
+contribute. This leaves at least $m^3\ge L(k)$.
+
+\section{A transversal of size two and no common point}
+Fix for now a transversal $P=\{a,b\}$ of size two. Denote the counts
+according as $C\cap P$ is empty, $\{a\}$, $\{b\}$ or $P$ by
+$n_0,n_a,n_b,n_2$. Every edge meeting $P$ in one point loses that
+point. An edge containing $P$ loses both points and receives a new
+private point distinct from all others and outside $V$. Take the set
+of resulting edges as $\G$. It is nonempty and $m$-uniform. Every
+subset of a cover avoiding $P$ has exactly the same intersection sizes
+with corresponding edges. Repeated projected edges impose the same
+constraint. Thus $n_0\le N(\G)$ by the identity injection.
+
+\paragraph{Extension bound.}
+For a fixed three-set $T$, at most $m$ counted covers contain $T$.
+If there is one, $T$ fails on some fixed edge. That edge must meet
+$T$ exactly once and contain the added point, leaving $m$ choices.
+Fix an edge missing $a$ and write it as $\{b\}\cup U$.
+A cover containing both endpoints has a point in $U$, hence
+$n_2\le m^2$ by the extension bound. A cover containing only $a$
+takes a pair from $U$, giving $n_a\le mR$. Symmetrically $n_b\le mR$.
+Together the three budgets sum to $m^2+2mR=m^3$.
+
+\begin{lemma}
+One can choose and order $P$ so that $n_a\le mR-R$.
+\end{lemma}
+\begin{proof}
+Start at an endpoint $x$ of any minimum transversal.
+If two distinct edges avoid $x$, use $a=x$ and the other endpoint
+as $b$. Otherwise let $D$ be the unique edge avoiding $x$.
+For each $y\in D$, $\{x,y\}$ is a transversal. If two distinct edges
+avoid some such $y$, use $a=y,b=x$.
+
+In either of these choices there are distinct edges
+$\{b\}\cup U,\{b\}\cup W$ avoiding $a$. Set
+$I=U\cap W$, $r=|I|$ and $d=m-r\ge1$.
+Covers counted by $n_a$ with two or more points in $I$ contribute
+at most $m q(r)$ by the extension bound. The other covers have just
+three points apart from $a$ and need two in each of $U,W$. They
+therefore have one in each of $I,U\setminus W,W\setminus U$,
+giving at most $rd^2$. The saving is at least
+\[
+ m q(m)-m q(r)-rd^2=m q(d)+dr^2\ge q(m).
+\]
+Indeed $q(m)=q(d)+q(r)+dr$ and $dr(r-1)\ge q(r)$.
+This also covers $r=0$.
+
+In the remaining case each $y\in D$ has a unique avoiding edge $E_y$,
+since no point is common. The map $y\mapsto E_y$ cannot be constant:
+its common value would be disjoint from $D$. Retain two points with
+different images and choose $b\in D$ distinct from both, possible
+because $k\ge3$. Set $a=x$ and $U=D\setminus\{b\}$.
+For any pair $Q=\{y,z\}\subseteq U$ with $E_y\ne E_z$, the three-set
+$\{a\}\cup Q$ already double covers the family. Indeed $D$ contains
+$Q$ and every other edge contains $a$ and at least one of $y,z$.
+Such a pair admits no minimal extension. A single image class of
+size $t$ has $1\le t<m$, and there are $t(m-t)\ge m-1$ pairs
+crossing to its complement. They save at least $m(m-1)\ge R$.
+\end{proof}
+
+Use this same $P$ for the projection and all four counts. If $\G$ is
+admissible, the lemma gives the required step. Suppose instead that
+$\G$ consists of two disjoint edges. It contains a private point:
+otherwise all original edges meet $P$ once, both sides occur, and
+any two on opposite sides intersect outside $P$. Their projections
+must coincide, forcing just one projected edge. With a private point
+fixed, exactly $(m-1)R$ of the $B(m)$ choices of a pair on each side
+use it. None comes from an original cover avoiding $P$. Thus the basic
+three budgets alone give deficit at least $(m-1)R\ge L(m+1)$,
+since $3(m-1)\ge m+1$. This completes the induction.
+
+\section{Attainment and comparison}
+Take two edges sharing just one point. Choosing two points in each
+of the disjoint parts gives $B(k-1)$ minimal covers. This is the
+case $p=i=2,d=1$ and core size one of \cite[Proposition~2.2]{bai}.
+The family is admissible. The possible counts form a nonempty bounded
+set of nonnegative integers, so a maximum exists.
+By \eqref{step} its deficit is at most $(k-1)^3$.
+Finally $L(k)/k^3=(1-1/k)(1-2/k)/6\ge1/27$.
+This proves Theorem~\ref{main}.
+
+\paragraph{Formalization.}
+The Lean 4 declaration \texttt{P94.cubicGap} in \texttt{Contract94.lean}
+expresses both bounds and attainment. The ground set is the union of
+the family. The proof transports all subsets under injective relabeling
+and checks minimality against every proper subset. It uses no external
+enumeration certificate.
+
+\paragraph{Contributions.}
+Bowen Zuo provided the ideas, decisions and methods and coordinated
+the research. Xiaojuan Luo oversaw its direction. AI assisted with
+writing code and related work.
+
+\begin{thebibliography}{1}
+\bibitem{bai}
+Y. Bai, H. Gu, B. Patk\'os and W. J. T. Zang,
+\emph{Maximum number of minimal covers of a family},
+\href{https://arxiv.org/abs/2612.27071v1}{arXiv:2612.27071v1}, 2026.
+\end{thebibliography}
+\end{document}

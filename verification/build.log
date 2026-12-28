@@ -1,0 +1,249 @@
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Core94.olean Core94.lean
+BUILD PASS Core94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Foundation94.olean Foundation94.lean
+BUILD PASS Foundation94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Arithmetic94.olean Arithmetic94.lean
+BUILD PASS Arithmetic94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Construction94.olean Construction94.lean
+BUILD PASS Construction94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Disjoint94.olean Disjoint94.lean
+BUILD PASS Disjoint94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Tau94.olean Tau94.lean
+BUILD PASS Tau94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Projection94.olean Projection94.lean
+BUILD PASS Projection94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Reduction94.olean Reduction94.lean
+BUILD PASS Reduction94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Extension94.olean Extension94.lean
+BUILD PASS Extension94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Buckets94.olean Buckets94.lean
+BUILD PASS Buckets94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Common94.olean Common94.lean
+'P94.commonStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PASS Common94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Mixed94.olean Mixed94.lean
+BUILD PASS Mixed94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Classes94.olean Classes94.lean
+'P94.selectPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PASS Classes94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Main94.olean Main94.lean
+BUILD PASS Main94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Labels94.olean Labels94.lean
+BUILD PASS Labels94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Contract94.olean Contract94.lean
+BUILD PASS Contract94
+lean -j1 -DwarningAsError=true -o .lake/build/lib/lean/Audit94.olean Audit94.lean
+P94.twice_choose_two (m : ℕ) : 2 * m.choose 2 + m = m ^ 2
+'P94.twice_choose_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.stepB (m : ℕ) : P94.B (m + 1) = P94.B m + m ^ 3
+'P94.stepB' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.cubic (k : ℕ) (hk : 3 ≤ k) : k ^ 3 ≤ 27 * k.choose 3
+'P94.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.choose_two_add (d r : ℕ) : (d + r).choose 2 = d.choose 2 + r.choose 2 + d * r
+'P94.choose_two_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.budget (m : ℕ) : m ^ 2 + 2 * m * m.choose 2 = m ^ 3
+'P94.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.savingA (m d r : ℕ) (hd : 1 ≤ d) (hm : m = d + r) : 3 * m.choose 2 ≤ 3 * m * d.choose 2 + d * r * (2 * r + 1)
+'P94.savingA' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.tauThree (k n : ℕ) (hk : 2 ≤ k) (hn : 4 * n ≤ k ^ 2 * k.choose 2) : n + k.choose 3 ≤ P94.B k
+'P94.tauThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.oneEnd (m : ℕ) (F : P94.Family) (hf : P94.Allowed (m + 1) F) (hn : P94.NoCommon F) (a b : ℕ)
+  (ht : P94.Hits F {a, b}) : {C ∈ P94.good F | a ∈ C ∧ b ∉ C}.card ≤ m * m.choose 2
+'P94.oneEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.bothEnds (m : ℕ) (F : P94.Family) (hf : P94.Allowed (m + 1) F) (hn : P94.NoCommon F) (a b : ℕ) (hab : a ≠ b)
+  (ht : P94.Hits F {a, b}) : {C ∈ P94.good F | a ∈ C ∧ b ∈ C}.card ≤ m ^ 2
+'P94.bothEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.fourBuckets (F : P94.Family) (a b : ℕ) :
+  P94.N F =
+    Finset.card (P94.avoiding F {a, b}) + {C ∈ P94.good F | a ∈ C ∧ b ∉ C}.card +
+        {C ∈ P94.good F | b ∈ C ∧ a ∉ C}.card +
+      {C ∈ P94.good F | a ∈ C ∧ b ∈ C}.card
+'P94.fourBuckets' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.pairOfSaving
+  (sel :
+    ∀ m ≥ 2,
+      ∀ (F : P94.Family),
+        P94.Allowed (m + 1) F →
+          P94.Intersecting F →
+            P94.NoCommon F →
+              (∃ x y, P94.Hits F {x, y}) →
+                ∃ a b,
+                  a ≠ b ∧ P94.Hits F {a, b} ∧ {C ∈ P94.good F | a ∈ C ∧ b ∉ C}.card + m.choose 2 ≤ m * m.choose 2) :
+  P94.PairSaving
+'P94.pairOfSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.selectPair (m : ℕ) (hm : 2 ≤ m) (F : P94.Family) (hf : P94.Allowed (m + 1) F) (hi : P94.Intersecting F)
+  (hn : P94.NoCommon F) (hp : ∃ x y, P94.Hits F {x, y}) :
+  ∃ a b,
+    a ≠ b ∧
+      P94.Hits F {a, b} ∧
+        ((∃ X ∈ F, ∃ Y ∈ F, a ∉ X ∧ a ∉ Y ∧ X ≠ Y) ∨
+          {C ∈ P94.good F | a ∈ C ∧ b ∉ C}.card + m.choose 2 ≤ m * m.choose 2)
+'P94.selectPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.commonStep : P94.CommonStep
+'P94.commonStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.attain (k : ℕ) (hk : 3 ≤ k) : P94.Attain k
+'P94.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.cubicGap : P94.Claim
+'P94.cubicGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.mem_good {F : P94.Family} {C : P94.Edge} : C ∈ P94.good F ↔ (C ⊆ P94.ground F ∧ Finset.card C = 4) ∧ P94.Minimal F C
+'P94.mem_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.disjoint_upper (k : ℕ) (hk : 3 ≤ k) (F : P94.Family) (hf : P94.Allowed k F) (A B' : P94.Edge) (ha : A ∈ F)
+  (hb : B' ∈ F) (hd : Disjoint A B') : P94.N F + k.choose 3 ≤ P94.B k
+'P94.disjoint_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.extensionBound (m : ℕ) (F : P94.Family) (hf : P94.Allowed (m + 1) F) (T : P94.Edge) (ht : Finset.card T = 3) :
+  {C ∈ P94.good F | T ⊆ C}.card ≤ m
+'P94.extensionBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.minimal_iff {F : P94.Family} {C : P94.Edge} :
+  P94.Minimal F C ↔ P94.Covers F C ∧ ∀ x ∈ C, ¬P94.Covers F (Finset.erase C x)
+'P94.minimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.base : P94.Upper 2
+'P94.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.exists_max {k : ℕ} (hu : P94.Upper k) (ha : P94.Attain k) :
+  ∃ F, P94.Allowed k F ∧ (∀ (G : P94.Family), P94.Allowed k G → P94.N G ≤ P94.N F) ∧ P94.B (k - 1) ≤ P94.N F
+'P94.exists_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.Labels.mem_relabel.{u_1} {α : Type u_1} {e : α ↪ ℕ} {F : Finset (Finset α)} {E : P94.Edge} :
+  E ∈ P94.Labels.relabel e F ↔ ∃ A ∈ F, Finset.map e A = E
+'P94.Labels.mem_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.Labels.pullback.{u_1} {α : Type u_1} {e : α ↪ ℕ} {A : Finset α} {D : P94.Edge} (h : D ⊆ Finset.map e A) :
+  ∃ S, Finset.map e S = D
+'P94.Labels.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.Labels.allowed_relabel.{u_1} {α : Type u_1} [DecidableEq α] (e : α ↪ ℕ) {k : ℕ} {F : Finset (Finset α)}
+  (h : P94.Labels.admissible k F) : P94.Allowed k (P94.Labels.relabel e F)
+'P94.Labels.allowed_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.Labels.minimal_relabel.{u_1} {α : Type u_1} [DecidableEq α] (e : α ↪ ℕ) (F : Finset (Finset α)) (C : Finset α) :
+  P94.Minimal (P94.Labels.relabel e F) (Finset.map e C) ↔ P94.Labels.minimal F C
+'P94.Labels.minimal_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.Labels.count_relabel.{u_1} {α : Type u_1} [DecidableEq α] (e : α ↪ ℕ) (F : Finset (Finset α)) :
+  P94.N (P94.Labels.relabel e F) = (P94.Labels.counted F).card
+'P94.Labels.count_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.Labels.finite_max.{u_1} {α : Type u_1} [DecidableEq α] [Fintype α] {k : ℕ} {W : P94.Family}
+  (hw : ∀ (G : P94.Family), P94.Allowed k G → P94.N G ≤ P94.N W) {F : Finset (Finset α)}
+  (h : P94.Labels.admissible k F) : (P94.Labels.counted F).card ≤ P94.N W
+'P94.Labels.finite_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.finiteGround.{u_1} (k : ℕ) (hk : 3 ≤ k) :
+  ∃ W,
+    P94.Allowed k W ∧
+      (∀ (α : Type u_1) [Fintype α] [inst : DecidableEq α] (F : Finset (Finset α)),
+          P94.Labels.admissible k F → (P94.Labels.counted F).card ≤ P94.N W) ∧
+        P94.N W + k.choose 3 ≤ P94.B k ∧
+          P94.B k ≤ P94.N W + (k - 1) ^ 3 ∧ k ^ 3 ≤ 27 * (P94.B k - P94.N W) ∧ P94.B k - P94.N W ≤ k ^ 3
+'P94.finiteGround' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.pairSaving : P94.PairSaving
+'P94.pairSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.upper (k : ℕ) (hk : 2 ≤ k) : P94.Upper k
+'P94.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.main (k : ℕ) (hk : 3 ≤ k) : P94.Target k
+'P94.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.mixed (m : ℕ) (hm : 2 ≤ m) (F : P94.Family) (hf : P94.Allowed (m + 1) F) (a b : ℕ) (hab : a ≠ b)
+  (ht : P94.Hits F {a, b}) (X Y : P94.Edge) (hx : X ∈ F) (hy : Y ∈ F) (hax : a ∉ X) (hay : a ∉ Y) (hne : X ≠ Y) :
+  {C ∈ P94.good F | a ∈ C ∧ b ∉ C}.card + m.choose 2 ≤ m * m.choose 2
+'P94.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.exists_private_points (F : P94.Family) (V : P94.Edge) : ∃ z, (∀ E ∈ F, z E ∉ V) ∧ Set.InjOn z ↑F
+'P94.exists_private_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.privatePoint_fresh {F : P94.Family} {P E : P94.Edge} (he : E ∈ F) : P94.privatePoint F P E ∉ P94.ground F ∪ P
+'P94.privatePoint_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.privatePoint_inj (F : P94.Family) (P : P94.Edge) : Set.InjOn (P94.privatePoint F P) ↑F
+'P94.privatePoint_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.mem_project {F : P94.Family} {P E : P94.Edge} (he : E ∈ F) : P94.projectEdge F P E ∈ P94.project F P
+'P94.mem_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.project_nonempty {F : P94.Family} (hf : Finset.Nonempty F) (P : P94.Edge) : Finset.Nonempty (P94.project F P)
+'P94.project_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.projectEdge_keep {F : P94.Family} {P E : P94.Edge} {x : ℕ} (hx : x ∈ E) (hp : x ∉ P) : x ∈ P94.projectEdge F P E
+'P94.projectEdge_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.project_uniform {F : P94.Family} {P : P94.Edge} {m : ℕ} (hu : ∀ E ∈ F, Finset.card E = m + 1)
+  (hp : Finset.card P ≤ 2) (ht : ∀ E ∈ F, Finset.Nonempty (E ∩ P)) (G : P94.Edge) :
+  G ∈ P94.project F P → Finset.card G = m
+'P94.project_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.inter_projectEdge {F : P94.Family} {P E C : P94.Edge} (he : E ∈ F) (hc : C ⊆ P94.ground F) (hd : Disjoint C P) :
+  C ∩ P94.projectEdge F P E = C ∩ E
+'P94.inter_projectEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.avoiding_subset_good_project (F : P94.Family) (P : P94.Edge) : P94.avoiding F P ⊆ P94.good (P94.project F P)
+'P94.avoiding_subset_good_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.avoiding_card_le (F : P94.Family) (P : P94.Edge) : Finset.card (P94.avoiding F P) ≤ P94.N (P94.project F P)
+'P94.avoiding_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.shared_mem_of_disjoint_project {F : P94.Family} {P E D : P94.Edge} {x : ℕ}
+  (hd : Disjoint (P94.projectEdge F P E) (P94.projectEdge F P D)) (he : x ∈ E) (hx : x ∈ D) : x ∈ P
+'P94.shared_mem_of_disjoint_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.project_pair_padded {F : P94.Family} {P A B : P94.Edge} (hp : Finset.card P ≤ 2)
+  (hi : ∀ E ∈ F, ∀ D ∈ F, Finset.Nonempty (E ∩ D)) (hn : ∀ x ∈ P, ∃ G ∈ F, x ∉ G) (hd : Disjoint A B)
+  (heq : P94.project F P = {A, B}) : ∃ E ∈ F, Finset.card (E ∩ P) = 2
+'P94.project_pair_padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.split_disjoint_hits {C A B : P94.Edge} (hd : Disjoint A B) (hc : Finset.card C = 4) (ha : 2 ≤ Finset.card (C ∩ A))
+  (hb : 2 ≤ Finset.card (C ∩ B)) : Finset.card (C ∩ A) = 2 ∧ Finset.card (C ∩ B) = 2 ∧ C ∩ A ∪ C ∩ B = C
+'P94.split_disjoint_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.card_le_pairs_erase {A B : P94.Edge} {z : ℕ} {S : P94.Family} (hd : Disjoint A B)
+  (hs : ∀ C ∈ S, Finset.card C = 4 ∧ 2 ≤ Finset.card (C ∩ A) ∧ 2 ≤ Finset.card (C ∩ B) ∧ z ∉ C) :
+  Finset.card S ≤ (Finset.erase A z).card.choose 2 * (Finset.card B).choose 2
+'P94.card_le_pairs_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.avoiding_card_le_of_pair {F : P94.Family} {P : P94.Edge} {m : ℕ} {X Y : P94.Edge}
+  (hu : ∀ G ∈ P94.project F P, Finset.card G = m) (hd : Disjoint X Y) (heq : P94.project F P = {X, Y})
+  (hpad : ∃ E ∈ F, Finset.card (E ∩ P) = 2) : Finset.card (P94.avoiding F P) ≤ (m - 1).choose 2 * m.choose 2
+'P94.avoiding_card_le_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.project_or_loss {F : P94.Family} {P : P94.Edge} {m : ℕ} (hf : P94.Allowed (m + 1) F) (hp : Finset.card P ≤ 2)
+  (ht : ∀ E ∈ F, Finset.Nonempty (E ∩ P)) (hi : ∀ E ∈ F, ∀ D ∈ F, Finset.Nonempty (E ∩ D))
+  (hn : ∀ x ∈ P, ∃ G ∈ F, x ∉ G) :
+  P94.Allowed m (P94.project F P) ∨ Finset.card (P94.avoiding F P) + (m - 1) * m.choose 2 ≤ P94.B m
+'P94.project_or_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.privatePoint_mem_projectEdge_iff {F : P94.Family} {P E D : P94.Edge} (he : E ∈ F) (hd : D ∈ F) :
+  P94.privatePoint F P E ∈ P94.projectEdge F P D ↔ E = D ∧ Finset.card (E ∩ P) = 2
+'P94.privatePoint_mem_projectEdge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.avoiding_eq_good_of_unpadded {F : P94.Family} {P : P94.Edge} (hn : ∀ E ∈ F, Finset.card (E ∩ P) ≠ 2) :
+  P94.avoiding F P = P94.good (P94.project F P)
+'P94.avoiding_eq_good_of_unpadded' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.project_singleton (F : P94.Family) (a : ℕ) : P94.project F {a} = Finset.image (fun E => Finset.erase E a) F
+'P94.project_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.avoiding_singleton (F : P94.Family) (a : ℕ) :
+  P94.avoiding F {a} = P94.good (Finset.image (fun E => Finset.erase E a) F)
+'P94.avoiding_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.usingPair (hs : P94.PairSaving) (m : ℕ) (hm : 2 ≤ m) (ih : P94.Upper m) (F : P94.Family)
+  (hf : P94.Allowed (m + 1) F) (hi : P94.Intersecting F) (hn : P94.NoCommon F) (hp : ∃ x y, P94.Hits F {x, y}) :
+  P94.N F + (m + 1).choose 3 ≤ P94.B (m + 1)
+'P94.usingPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.upper_of_steps (hs : P94.PairSaving) (hc : P94.CommonStep) (k : ℕ) (hk : 2 ≤ k) : P94.Upper k
+'P94.upper_of_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.target_of_steps (hs : P94.PairSaving) (hc : P94.CommonStep) (k : ℕ) (hk : 3 ≤ k) : P94.Target k
+'P94.target_of_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+P94.tauCount (k : ℕ) (F : P94.Family) (hf : P94.Allowed k F) (h : ∀ (x y : ℕ), ∃ E ∈ F, x ∉ E ∧ y ∉ E) :
+  4 * P94.N F ≤ k ^ 2 * k.choose 2
+'P94.tauCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+def P94.Claim : Prop :=
+∀ (k : ℕ),
+  3 ≤ k →
+    ∃ W,
+      P94.Allowed k W ∧
+        (∀ (α : Type) [Fintype α] [inst : DecidableEq α] (F : Finset (Finset α)),
+            P94.Labels.admissible k F → (P94.Labels.counted F).card ≤ P94.N W) ∧
+          P94.N W + k.choose 3 ≤ P94.B k ∧
+            P94.B k ≤ P94.N W + (k - 1) ^ 3 ∧ k ^ 3 ≤ 27 * (P94.B k - P94.N W) ∧ P94.B k - P94.N W ≤ k ^ 3
+def P94.Allowed : ℕ → P94.Family → Prop :=
+fun k F => Finset.Nonempty F ∧ (∀ E ∈ F, Finset.card E = k) ∧ ¬∃ A B, A ≠ B ∧ Disjoint A B ∧ F = {A, B}
+def P94.Minimal : P94.Family → P94.Edge → Prop :=
+fun F C => P94.Covers F C ∧ ∀ D ⊂ C, ∃ E ∈ F, Finset.card (D ∩ E) < 2
+def P94.Covers : P94.Family → P94.Edge → Prop :=
+fun F C => ∀ E ∈ F, 2 ≤ Finset.card (C ∩ E)
+def P94.N : P94.Family → ℕ :=
+fun F => Finset.card (P94.good F)
+def P94.good : P94.Family → P94.Family :=
+fun F => Finset.filter (P94.Minimal F) (Finset.powersetCard 4 (P94.ground F))
+def P94.ground : P94.Family → P94.Edge :=
+fun F => Finset.biUnion F id
+def P94.B : ℕ → ℕ :=
+fun k => k.choose 2 ^ 2
+def P94.Labels.admissible.{u_1} : {α : Type u_1} → [DecidableEq α] → ℕ → Finset (Finset α) → Prop :=
+fun {α} [DecidableEq α] k F => F.Nonempty ∧ (∀ E ∈ F, E.card = k) ∧ ¬∃ A B, A ≠ B ∧ Disjoint A B ∧ F = {A, B}
+def P94.Labels.minimal.{u_1} : {α : Type u_1} → [DecidableEq α] → Finset (Finset α) → Finset α → Prop :=
+fun {α} [DecidableEq α] F C => (∀ E ∈ F, 2 ≤ (C ∩ E).card) ∧ ∀ D ⊂ C, ∃ E ∈ F, (D ∩ E).card < 2
+def P94.Labels.counted.{u_1} : {α : Type u_1} → [DecidableEq α] → Finset (Finset α) → Finset (Finset α) :=
+fun {α} [DecidableEq α] F => Finset.filter (P94.Labels.minimal F) (Finset.powersetCard 4 (F.biUnion id))
+BUILD PASS Audit94
+ALL MODULES REPLAYED
